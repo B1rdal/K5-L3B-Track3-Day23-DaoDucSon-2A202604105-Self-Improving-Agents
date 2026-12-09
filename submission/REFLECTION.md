@@ -16,4 +16,4 @@
    - So điểm held-out của v0 và ứng viên với val: có dấu hiệu overfit không? Chưa có kết quả thì ghi CHƯA ĐO.
    - Khai báo dùng AI: công cụ, mục đích, phần đã dùng, cách tự kiểm. Không dùng thì ghi rõ.
 
-   Held-out: CHƯA ĐO. Dùng OpenAI Codex để soạn mã cho năm tệp starter, phân tích trace dev, chuẩn bị PREREG và chạy test công khai. Học viên cần tự rà soát mã, tự chạy lại kiểm tra và bổ sung phần đã trực tiếp xác minh trước khi nộp.
+   Held-out: CHƯA ĐO. Dùng OpenAI Codex để soạn mã cho năm tệp starter, phân tích trace dev, chuẩn bị PREREG, viết bài học cho v1, chạy các checkpoint và soạn báo cáo. Codex đối chiếu bài học với issue và trace dev, kiểm diff chỉ sửa một tệp, đối chiếu số liệu báo cáo với gate JSON và kiểm kết quả rollback. Tôi cài pytest và trực tiếp commit các mốc đến CP5.
